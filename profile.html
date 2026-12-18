@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Профіль — Відгадай мелодію</title><link rel="stylesheet" href="css/style.css"><script src="js/storage.js" defer></script><script src="js/profile.js" defer></script></head><body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">♫</span> МЕЛОДІЯ</a><nav class="main-nav"><a href="index.html">Головна</a><a href="levels.html">Рівні</a><a class="active" href="profile.html">Профіль</a><a href="leaderboard.html">Рекорди</a></nav><a class="header-score" href="profile.html"><span>★</span> <strong id="header-score">0</strong></a></header>
+<main class="page-main narrow"><div class="page-intro"><div class="eyebrow">ТВОЇ РЕЗУЛЬТАТИ</div><h1>Мій <span>профіль</span></h1><p>Твоя статистика, досягнення та історія музичних викликів.</p></div>
+<section class="profile-card"><div class="avatar">♫</div><label for="player-name">Твій нікнейм</label><div class="name-row"><input id="player-name" maxlength="20" placeholder="Музичний знавець"><button id="save-name" class="button button-primary">Зберегти</button></div>
+<section class="rank-card">
+  <div class="rank-heading"><span id="rank-icon">🌱</span><div><small>ТВІЙ РАНГ</small><strong id="rank-name">Новачок</strong></div><b id="xp-value">0 XP</b></div>
+  <div class="xp-track"><div id="xp-progress" class="xp-fill"></div></div>
+  <p id="xp-next">Починай грати, щоб заробляти досвід!</p>
+</section>
+<div class="profile-stats">
+  <div><strong id="profile-score">0</strong><span>балів</span></div>
+  <div><strong id="profile-levels">0</strong><span>пройдено рівнів</span></div>
+  <div><strong id="profile-accuracy">—</strong><span>точність</span></div>
+  <div><strong id="profile-games">0</strong><span>зіграно ігор</span></div>
+  <div><strong id="profile-streak">0</strong><span>краща серія</span></div>
+  <div><strong id="profile-achievement-count">0</strong><span>досягнень</span></div>
+</div>
+<h2 class="subsection-title">Досягнення</h2><div id="profile-achievements"></div><h2 class="subsection-title">Останні ігри</h2><div id="profile-history"></div>
+<div class="profile-extra-actions"><a class="button button-secondary" href="leaderboard.html">Таблиця рекордів →</a></div>
+<button id="reset-progress" class="button button-danger">Очистити прогрес</button></section></main><footer><span>♫ МЕЛОДІЯ</span><span>Грай, слухай, впізнавай.</span></footer></body></html>

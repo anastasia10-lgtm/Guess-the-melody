@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Рекорди — Відгадай мелодію</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/storage.js" defer></script>
+  <script src="js/leaderboard.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">♫</span> МЕЛОДІЯ</a>
+  <nav class="main-nav"><a href="index.html">Головна</a><a href="levels.html">Рівні</a><a href="profile.html">Профіль</a><a class="active" href="leaderboard.html">Рекорди</a></nav>
+  <a class="header-score" href="profile.html"><span>★</span> <strong id="header-score">0</strong></a>
+</header>
+<main class="page-main narrow">
+  <div class="page-intro"><div class="eyebrow">ТВОЇ ДОСЯГНЕННЯ</div><h1>Таблиця <span>рекордів</span></h1><p>Найкращі результати, збережені в цьому браузері.</p></div>
+  <section class="profile-card">
+    <div class="leaderboard-summary"><span>🏆</span><div><strong id="best-score">0</strong><small>Твій найкращий результат за одну гру</small></div></div>
+    <div id="leaderboard-list" class="leaderboard-list"></div>
+    <p class="leaderboard-note">Це локальна таблиця рекордів. Щоб бачити результати інших гравців на різних пристроях, потрібен сервер і спільна база даних.</p>
+    <a class="button button-primary" href="levels.html">Повернутися до гри</a>
+  </section>
+</main>
+<footer><span>♫ МЕЛОДІЯ</span><span>Грай, слухай, впізнавай.</span></footer>
+</body>
+</html>

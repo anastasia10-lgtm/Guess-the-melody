@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гра — Відгадай мелодію</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/storage.js" defer></script>
+  <script src="data/songs.js" defer></script>
+  <script src="js/game.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">♫</span> МЕЛОДІЯ</a>
+    <nav class="main-nav"><a href="index.html">Головна</a><a class="active" href="levels.html">Рівні</a><a href="profile.html">Профіль</a><a href="leaderboard.html">Рекорди</a></nav>
+    <a class="header-score" href="profile.html"><span>★</span> <strong id="header-score">0</strong></a>
+  </header>
+  <main class="page-main game-main">
+    <div class="game-topline">
+      <a class="back-link" href="levels.html">← До рівнів</a>
+      <span id="mode-label" class="mode-label">КЛАСИЧНА ГРА</span>
+      <span class="game-score">★ <strong id="game-score">0</strong></span>
+    </div>
+    <section id="game-screen" class="game-panel">
+      <div class="game-heading">
+        <div><div class="eyebrow" id="game-category">КАТЕГОРІЯ</div><h1 id="game-level-title">Завантаження...</h1></div>
+        <div class="question-counter" id="question-counter">1 / 5</div>
+      </div>
+      <div class="progress-track"><div id="question-progress" class="progress-fill"></div></div>
+      <div class="timer-row"><span>ЧАС НА ВІДПОВІДЬ</span><strong id="timer">00:20</strong></div>
+      <div class="audio-card">
+        <div class="audio-disc"><span>♫</span></div>
+        <div class="audio-info"><strong>Послухай мелодію</strong><span id="audio-caption">Натисни кнопку, щоб почати прослуховування</span></div>
+        <button id="play-audio" class="play-button" aria-label="Відтворити мелодію">▶</button>
+        <div class="audio-bars" id="audio-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <p class="demo-notice" id="demo-notice">Демонстраційний режим: звучить оригінальний синтезований фрагмент. Для музичних записів додай власні або ліцензовані аудіофайли.</p>
+      <h2 class="answer-title">Яка це мелодія?</h2>
+      <div id="answers" class="answers-grid"></div>
+      <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+      <div id="hint-box" class="hint-box hidden" role="status" aria-live="polite"></div>
+      <div class="game-utility-controls">
+        <button id="hint-button" class="button button-ghost" type="button">Підказка −50 балів</button>
+        <button id="skip-button" class="button button-ghost" type="button">Пропустити</button>
+        <button id="pause-button" class="button button-ghost" type="button">Ⅱ Пауза</button>
+      </div>
+      <div class="game-controls"><button id="check-answer" class="button button-primary" disabled>Перевірити відповідь</button><button id="next-question" class="button button-primary hidden">Наступне запитання →</button></div>
+    </section>
+    <section id="result-screen" class="game-panel result-panel hidden">
+      <div class="result-icon">🏆</div><div class="eyebrow">РІВЕНЬ ЗАВЕРШЕНО</div><h1 id="result-title">Чудова гра!</h1>
+      <p id="result-description" class="result-description"></p>
+      <div class="result-stats"><div><strong id="result-score">0</strong><span>набрано балів</span></div><div><strong id="result-correct">0/5</strong><span>правильних відповідей</span></div><div><strong id="result-accuracy">0%</strong><span>точність</span></div></div>
+      <div id="new-achievements" class="achievement-list"></div>
+      <div class="hero-actions centered"><a class="button button-ghost" href="levels.html">До рівнів</a><button id="replay" class="button button-primary">Зіграти ще раз ↻</button></div>
+    </section>
+  </main>
+  <footer><span>♫ МЕЛОДІЯ</span><span>Грай, слухай, впізнавай.</span></footer>
+</body>
+</html>

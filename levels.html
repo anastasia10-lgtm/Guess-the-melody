@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Рівні — Відгадай мелодію</title><link rel="stylesheet" href="css/style.css"><script src="js/storage.js" defer></script><script src="js/levels.js" defer></script></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">♫</span> МЕЛОДІЯ</a><nav class="main-nav"><a href="index.html">Головна</a><a class="active" href="levels.html">Рівні</a><a href="profile.html">Профіль</a><a href="leaderboard.html">Рекорди</a></nav><a class="header-score" href="profile.html"><span>★</span> <strong id="header-score">0</strong></a></header>
+<main class="page-main"><div class="page-intro"><div class="eyebrow">ОБИРАЙ СВІЙ ВИКЛИК</div><h1>Музичні <span>рівні</span></h1><p>Обирай одну з трьох категорій і проходь простий та складний рівні.</p></div>
+<div class="mode-grid">
+<a class="mode-card" href="game.html?mode=timed"><span>⏱️</span><strong>На час</strong><small>60 секунд на максимум відповідей</small></a>
+<a class="mode-card" href="game.html?mode=endless"><span>♾️</span><strong>Нескінченна гра</strong><small>Грай, доки не захочеш зупинитися</small></a>
+<a class="mode-card" href="game.html?mode=daily"><span>☀️</span><strong>Щоденний виклик</strong><small>Добірка дня — спробуй свій рекорд</small></a>
+</div>
+<div class="filter-row" id="category-filters"><button class="filter-chip selected" data-category="all">Усі категорії</button><button class="filter-chip" data-category="ukrainian">🇺🇦 Українська</button><button class="filter-chip" data-category="world">🌍 Зарубіжна</button><button class="filter-chip" data-category="classical">🎻 Класика</button></div>
+<section class="levels-grid" id="levels-grid"></section></main>
+<footer><span>♫ МЕЛОДІЯ</span><span>Твій прогрес зберігається на цьому пристрої.</span></footer></body></html>
