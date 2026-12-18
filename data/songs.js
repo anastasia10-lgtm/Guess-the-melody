@@ -1,0 +1,21 @@
+
+const songs = [
+  {id:"ua-a",title:"Ой у лузі червона калина",artist:"slap-house-version",category:"ukrainian",difficulty:"easy",audio:"audio/white_records-hey-hey-rise-up-slap-house-version-216346.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"ua-b",title:"Щедрик(Ivan_Luzan)",artist:"Ivan_Luzan",category:"ukrainian",difficulty:"easy",audio:"audio/ivan_luzan-carol-of-the-bells-177048.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"ua-c",title:"Ніч яка місячна(JuliusH)",artist:"JuliusH",category:"ukrainian",difficulty:"hard",audio:"audio/juliush-moonlight-night-ukrainian-folksong-a-guitar-70723.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"ua-d",title:"Руслана-Дикі танці(colt_fingaz)",artist:"colt_fingaz",category:"ukrainian",difficulty:"hard",audio:"audio/colt_fingaz-colt-fingaz-331670.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"ua-e",title:"Марш українських націоналістів",artist:"Oles Babiy, Omelian Nyzhankivskyi",category:"ukrainian",difficulty:"easy",audio:"audio/Zrodylys_my_velykoyi_hodyny.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"ua-f",title:"Їхав козак за Дунай(Roderich Kahn)",artist:"Roderich Kahn",category:"ukrainian",difficulty:"hard",audio:"audio/Schoene_Minka_RK01.mp3",clipStart:0,clipDuration:8,audioCredit:"Roderich Kahn, Schönе Minka, CC BY-SA 4.0, Wikimedia Commons. Фрагмент обрізано для гри.",demoPattern:[]},
+  {id:"wo-a",title:"ABBA-dancing queen",artist:"MarcoLucena1974",category:"world",difficulty:"easy",audio:"audio/marcolucena1974-001-abba-dancing-queen-566247.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"wo-b",title:"greensleeves",artist:"Ebunny",category:"world",difficulty:"hard",audio:"audio/ebunny-greensleeves-acoustic-379008.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"wo-c",title:"Drunken_Sailor",artist:"Midshipmen_Glee_Club_(1977)",category:"world",difficulty:"hard",audio:"audio/_Drunken_Sailor_,_performed_by_the_Midshipmen_Glee_Club_(1977).mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"wo-d",title:"The House of the Rising Sun",artist:"Pracchia-78",category:"world",difficulty:"easy",audio:"audio/Anonimo_-_The_House_of_the_Rising_Sun.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"wo-e",title:"Scarborough Fair",artist:"Melody: traditional; setting & sound file: Rabanus Flavus (Peter Gerloff)",category:"world",difficulty:"hard",audio:"audio/Scarborough_Fair_(ballad).mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"wo-f",title:"We wish you a merry Christmas",artist:"NastelBom",category:"world",difficulty:"easy",audio:"audio/nastelbom-we-wish-you-a-merry-christmas-643250.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"cl-a",title:"Lysenko-Zaporozky march",artist:"Lysenko",category:"classical",difficulty:"hard",audio:"audio/Lysenko_Zaporozky_march.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"cl-b",title:"Lysenko-Piano Sonata F minor",artist:"Lysenko",category:"classical",difficulty:"hard",audio:"audio/Lysenko-Piano-Sonata-F-minor-3.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"cl-c",title:"Beethoven-Moonlight Sonata",artist:"Beethoven",category:"classical",difficulty:"easy",audio:"audio/Beethoven_Sonate_n14_1er_mvt.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"cl-d",title:"Mozart-Symphony 40 g-moll Molto allegro",artist:"Mozart",category:"classical",difficulty:"easy",audio:"audio/Mozart_Symphony_40_g-moll_Molto_allegro.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"cl-e",title:"Chopin-Nocturne in E-flat major Op-9 No-2",artist:"Frédéric Chopin",category:"classical",difficulty:"easy",audio:"audio/Chopin_Nocturne_in_E-flat_Op-9_No-2.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]},
+  {id:"cl-f",title:"Chopin-Prelude in E minor, Op. 28 No. 4",artist:"Frédéric Chopin",category:"classical",difficulty:"hard",audio:"audio/Chopin_Prelude_op28_n4.mp3",clipStart:0,clipDuration:8,audioCredit:"",demoPattern:[]}
+];
